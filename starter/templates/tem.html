@@ -1,0 +1,48 @@
+ <figure class="card">
+  <div class="card__emoji">
+    {%IMAGE%}
+  </div>
+
+  <div class="card__title-box">
+    <h2 class="card__title">{%PRODUCTNAME%}</h2>
+  </div>
+
+  <div class="card__details">
+
+    <!-- NOT ORGANIC badge -->
+   <div class="card__detail-box">
+  <h6 class="card__detail">{%ORGANIC_LABEL%}</h6>
+</div>
+
+
+    <!-- Quantity -->
+    <div class="card__detail-box">
+      <h6 class="card__detail">{%QUANTITY%}</h6>
+    </div>
+
+    <!-- Price -->
+    <div class="card__detail-box">
+      <h6 class="card__detail card__detail--price">{%PRICE%}€</h6>
+    </div>
+
+  </div>
+
+  <a class="card__link" href="/product?id={%ID%}">
+    <span>Detail <i class="emoji-right">👉</i></span>
+  </a>
+</figure>
+<style>
+.hidden {
+  display: none;
+}
+
+.card__detail-box {
+  padding: 5px 10px;
+  border-radius: 4px;
+  margin-bottom: 6px;
+}
+
+.card__detail-box:not(.hidden) {
+  background: #f4f4f4;
+}
+</style>
